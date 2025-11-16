@@ -1,0 +1,7 @@
+cmake-build-debug/
+copy32
+*.o
+in.txt
+out.txt
+script.sh
+script_copy.sh
